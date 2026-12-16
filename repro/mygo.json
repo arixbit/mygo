@@ -1,0 +1,6 @@
+{
+  "name": "Inset Probe",
+  "identifier": "dev.example.insetprobe",
+  "version": "0.1.0",
+  "ios": {"distribution": "unsigned", "orientations": ["portrait", "landscape"]}
+}
